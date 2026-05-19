@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="loader">
+    <h1>NETFLIX</h1>
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">NETFLIX</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#movies">Movies</a></li>
+      <li><a href="#popular">Popular</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <input type="text" placeholder="Search" class="search-box" />
+      <button class="theme-btn">🌙</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Unlimited Entertainment</h1>
+      <p>Watch trending movies anytime anywhere.</p>
+      <button class="watch-btn">Watch Now</button>
+    </div>
+  </section>
+
+  <section class="movies" id="movies">
+    <h2>Trending Now</h2>
+    <div class="movie-container">
+
+      <div class="movie-card">
+        <img src="rrr.jpg" />
+        <div class="movie-info">
+          <h3>RRR</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="Leo Vijay.jpg" />
+        <div class="movie-info">
+          <h3>Leo</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="jawan.jpg" />
+        <div class="movie-info">
+          <h3>Jawan</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="Pushpa 2.jpg" />
+        <div class="movie-info">
+          <h3>Pushpa 2</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="kgf1.jpg" />
+        <div class="movie-info">
+          <h3>KGF</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="salaar.jpg" />
+        <div class="movie-info">
+          <h3>Salaar</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="GameChanger.jpg" />
+        <div class="movie-info">
+          <h3>GameChanger</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="Animal.jpg" />
+        <div class="movie-info">
+          <h3>Animal</h3>
+          <button>Play</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="popular" id="popular">
+    <h2>Popular Series</h2>
+    <div class="popular-grid">
+      <div class="popular-box">The King</div>
+      <div class="popular-box">Avatar</div>
+      <div class="popular-box">Wednesday</div>
+      <div class="popular-box">Dark</div>
+    </div>
+  </section>
+
+<section class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <p>Agar aapko is project ke baare me kuch poochna hai ya feedback dena hai, toh aap mujhe contact kar sakte hain.</p>
+        <div class="info-box">
+          <p><strong>Developer:</strong>Jara Hayat</p>
+          <p><strong>Email:</strong>jarahayat32@gmail.com</p> <p><strong>Location:</strong> India</p>
+        </div>
+      </div>
+
+      <form class="contact-form" action="https://formsubmit.co/jarahayat32@gmail.com" method="POST" id="contact-form">
+        <input type="text" placeholder="Your Name" required id="user_name"/>
+        <input type="email" placeholder="Your Email" required id="user_email"/>
+        <textarea placeholder="Your Message" rows="5" required id="message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer style="background:#111; padding:40px; text-align:center; border-top: 1px solid #222;">
+    <h2>Netflix Clone</h2>
+    <p style="font-size: 1.1rem; margin-top: 10px; color: #8c8c8c;">
+      Made ❤️ by <span style="color: #E50914; font-weight: bold;">Jara Hayat</span>
+    </p>
+  </footer>
+  <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <iframe id="trailerVideo" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <p style="text-align:center; color:gray;">Disclaimer: This is a personal frontend portfolio project built for learning purposes only. This site does not collect any user credentials or mimic official services.</p>
+  
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+      // Apni Public Key yahan dalein
+      emailjs.init("zwbTl1L_-aAzaVnWE"); 
+   })();
+</script>
+      
+  <script src="index.js"></script>
+</body>
+</html>
